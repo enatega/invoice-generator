@@ -1,0 +1,96 @@
+/* ============================================================
+   Enatega Invoice Generator — Global Styles
+   Design: Refined editorial with amber-indigo palette
+   ============================================================ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0f0f13;
+  --surface: #17171e;
+  --surface-2: #1e1e28;
+  --surface-3: #26263380;
+  --border: #2e2e3e;
+  --border-light: #3a3a50;
+  --text: #f0f0f8;
+  --text-muted: #7c7c9c;
+  --text-dim: #4a4a6a;
+  --primary: #f5c842;
+  --primary-dim: #f5c84220;
+  --primary-hover: #f7d460;
+  --accent: #6c63ff;
+  --accent-dim: #6c63ff18;
+  --danger: #ff6b6b;
+  --danger-dim: #ff6b6b18;
+  --success: #4ade80;
+  --shadow: 0 32px 64px -16px rgba(0, 0, 0, 0.6);
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.3);
+  --radius: 16px;
+  --radius-sm: 10px;
+  --radius-xs: 6px;
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb {
+  background: var(--border-light);
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--text-dim); }
+
+/* Focus */
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: var(--radius-xs);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-8px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.5; }
+}
+
+.fade-in {
+  animation: fadeIn 0.4s ease both;
+}
+
+/* Print */
+@media print {
+  body { background: white !important; }
+  .no-print { display: none !important; }
+}

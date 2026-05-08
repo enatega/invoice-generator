@@ -1,0 +1,259 @@
+.previewWrap {
+  position: sticky;
+  top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  animation: fadeIn 0.5s ease 0.1s both;
+}
+
+.previewHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.previewTitle {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.badge {
+  background: var(--primary-dim);
+  color: var(--primary);
+  border-radius: 99px;
+  padding: 3px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  font-family: var(--font-display);
+  letter-spacing: 0.08em;
+}
+
+/* Paper */
+.paper {
+  background: #ffffff;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  width: 100%;
+}
+
+.paperInner {
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Invoice Top */
+.invoiceTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.logoArea {
+  flex-shrink: 0;
+}
+
+.logo {
+  width: 80px;
+  height: 60px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.logoIcon {
+  font-size: 40px;
+  color: #c8cce0;
+}
+
+.invoiceMeta {
+  text-align: right;
+}
+
+.invoiceTitle {
+  font-family: 'Syne', sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: #1a1a2e;
+}
+
+.invoiceNum {
+  font-family: 'Syne', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: #5a5f7a;
+  margin-top: 4px;
+}
+
+.dateText {
+  font-size: 12px;
+  color: #8890a8;
+  margin-top: 8px;
+}
+
+.dueDate {
+  font-size: 12px;
+  color: #d44;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+/* Addresses */
+.addressGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  background: #f7f8ff;
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+.address {}
+.addressRight { text-align: right; }
+
+.addressKicker {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #9098b4;
+  margin-bottom: 4px;
+  font-family: 'Syne', sans-serif;
+}
+
+.addressName {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 2px;
+  font-family: 'Syne', sans-serif;
+}
+
+.addressText {
+  font-size: 11px;
+  color: #6870888;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  color: #70788a;
+}
+
+/* Table */
+.tableWrap {
+  border: 1px solid #e8eaf4;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.tableHead {
+  display: grid;
+  grid-template-columns: 1fr 48px 80px;
+  gap: 8px;
+  background: #f0f2ff;
+  padding: 8px 14px;
+}
+
+.tableHead span {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #7880a0;
+  font-family: 'Syne', sans-serif;
+}
+
+.tableBody {
+  display: flex;
+  flex-direction: column;
+}
+
+.tableRow {
+  display: grid;
+  grid-template-columns: 1fr 48px 80px;
+  gap: 8px;
+  padding: 8px 14px;
+  border-bottom: 1px solid #f0f2f8;
+}
+
+.tableRow:last-child { border-bottom: none; }
+
+.tableRow span {
+  font-size: 12px;
+  color: #3a3e58;
+}
+
+.colDesc { }
+.colQty { text-align: center; }
+.colTotal { text-align: right; }
+
+/* Totals */
+.totals {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-end;
+}
+
+.totalRow {
+  display: flex;
+  gap: 24px;
+  font-size: 12px;
+  color: #5a6070;
+  width: 200px;
+  justify-content: space-between;
+}
+
+.totalDivider {
+  width: 200px;
+  height: 1px;
+  background: #e0e2f0;
+  margin: 4px 0;
+}
+
+.totalFinal {
+  display: flex;
+  justify-content: space-between;
+  width: 200px;
+  gap: 24px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #1a1a2e;
+  font-family: 'Syne', sans-serif;
+}
+
+.totalAmount {
+  color: #4d49d3;
+}
+
+/* Note box */
+.noteBox {
+  background: #f7f8ff;
+  border-radius: 8px;
+  padding: 12px 14px;
+  border-left: 3px solid #c0c4e4;
+}
+
+.noteLabel {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #9098b4;
+  margin-bottom: 4px;
+  font-family: 'Syne', sans-serif;
+}
+
+.noteText {
+  font-size: 11px;
+  color: #707890;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
