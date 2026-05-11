@@ -56,7 +56,7 @@ export default function App() {
         <div className={styles.headerInner}>
           <div className={styles.brand}>
             <span className="material-symbols-outlined" style={{ fontSize: 22, color: 'var(--primary)' }}>receipt_long</span>
-            <span className={styles.brandName}>Enatega Invoice</span>
+            <span className={styles.brandName}>Invoice Generator</span>
             <span className={styles.brandBadge}>Open Source</span>
           </div>
 
